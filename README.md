@@ -1,7 +1,5 @@
----
-title: Event-Driven YARA Scanning on a Windows Endpoint
-date: December 21, 2025
----
+## Event-Driven YARA Scanning on a Windows Endpoint
+
 This case study was implemented in the same lab used for the LSASS and shadow copy scenarios. The environment remained unchanged:
 - Windows 10 endpoint
 - Sysmon (SwiftOnSecurity config)
